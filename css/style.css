@@ -1,0 +1,258 @@
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+*:focus {
+  outline: none;
+}
+::selection {
+  background: #ff6a00;
+  color: white;
+}
+* {
+  user-drag: none;
+  -webkit-user-drag: none;
+}
+body{
+    background: #f2f2f2;
+    font-family: 'Poppins', sans-serif;
+    animation: fadePage 1s ease;
+}
+@keyframes fadePage {
+    from {
+        opacity: 0;
+        transform: translateY(20px);
+    }
+    to {
+        opacity: 1;
+        transform: translateY(0);
+    }
+}
+
+.header{
+    padding: 25px;
+    
+}
+
+.nav{
+  max-width: 1400px;
+  margin: 0 auto;
+  padding: 25px 25px;
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  background: #ffffff;
+  border-radius: 40px;
+  box-shadow: 0 10px 30px rgba(0,0,0,0.1);
+  
+}
+
+.links{
+    display: flex;
+    gap: 30px;
+    align-items: center;
+    justify-content: center;
+    flex: 1;
+    
+}
+.links a{
+    list-style-type: none;
+    text-decoration: none;
+    color: black;
+}
+button {
+  background: #2d5eff;
+  color: white;
+  border: none;
+  padding: 15px 35px;
+  border-radius: 30px;
+  cursor: pointer;
+  animation: aumentar 3s ease;
+  font-family: 'Poppins', sans-serif;
+  filter: drop-shadow(0 0px 5px blue);
+}
+
+.text-mid{
+  max-width: 320px;
+  text-align: center;
+  background: #ffffff;
+  border-radius: 40px;
+  box-shadow: 0 10px 30px rgba(0,0,0,0.1);
+  margin: 0 auto;
+  padding: 5px 15px;
+  border: 1px solid rgba(128, 128, 128, 0.342);
+  transition: transform 0.2s ease;
+}
+button:hover {
+  transform: scale(1.05);
+}
+
+.hero{
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    justify-content: center;
+    margin-top: 30px;
+    text-align: center;
+    gap: 30px;
+}
+
+.header2 h1{
+    font-size: 3rem;
+}
+.header2 h2{
+    text-align: center;
+    background: linear-gradient(90deg, #ff6a00, #ffb347);
+    -webkit-background-clip: text;
+    -webkit-text-fill-color: transparent;
+    font-size: 2rem;
+}
+.header2 p{
+    max-width: 500px;
+    text-align: center;
+    padding-top: 30px;
+    color: #a0a0a0;
+    margin: 0 auto;
+}
+
+
+
+
+.model-iphone{
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    margin-top: 5%;
+}
+
+
+
+/* ===== TABLET ===== */
+@media (max-width: 900px) {
+  .nav {
+    flex-wrap: wrap;
+    justify-content: center;
+    gap: 20px;
+  }
+
+  .links {
+    flex: 100%;
+    justify-content: center;
+  }
+
+  button {
+    order: 3;
+  }
+
+  .header2 h1 {
+    font-size: 2.2rem;
+  }
+
+  .header2 h2 {
+    font-size: 1.5rem;
+  }
+
+  .model-iphone model-viewer {
+    width: 90%;
+    height: 400px;
+  }
+}
+
+@media (max-width: 600px) {
+  .header {
+    padding: 12px;
+  }
+
+  .nav {
+    flex-direction: column;
+    align-items: center;
+    justify-content: center;
+    gap: 12px;
+    padding: 18px 16px;
+    border-radius: 28px;
+  }
+
+  .nav img {
+    width: 28px;
+    height: 28px;
+  }
+
+  .nav span {
+    font-size: 1rem;
+  }
+
+  .links {
+    flex-direction: column;
+    gap: 12px;
+    max-width: 600px;
+  }
+
+  .links a {
+    font-size: 1rem;
+  }
+
+  button {
+    width: 100%;
+    max-width: 220px;
+    padding: 12px 20px;
+    font-size: 0.95rem;
+  }
+
+  .hero {
+    margin-top: 20px;
+    gap: 20px;
+    padding: 0 16px;
+  }
+
+  .text-mid {
+    width: 100%;
+    max-width: 280px;
+    padding: 8px 14px;
+    font-size: 0.9rem;
+    border-radius: 30px;
+  }
+
+  .header2 h1 {
+    font-size: 2.1rem;
+    line-height: 1.2;
+  }
+
+  .header2 h2 {
+    font-size: 1.5rem;
+    line-height: 1.3;
+    margin-top: 8px;
+  }
+
+  .header2 p {
+    font-size: 0.95rem;
+    line-height: 1.6;
+    padding-top: 16px;
+    max-width: 320px;
+  }
+
+  .model-iphone {
+    margin-top: 20px;
+    padding: 0 10px 20px;
+  }
+
+  .model-iphone model-viewer {
+    width: 100%;
+    max-width: 320px;
+    height: 320px;
+    margin: 0 auto;
+  }
+}
+
+.text-projetado{
+  margin-left: 300px;
+  
+}
+.text-projetado h1{
+  color: #ff6a00;
+}
+.text-projetado p {
+  outline: #ff6a00;
+}
+
+
